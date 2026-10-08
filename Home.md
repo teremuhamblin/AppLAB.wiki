@@ -30,7 +30,7 @@ docs/
 - v2.0.0 ✔ Structure + Modules + Docs  
 - v2.1.0 ☐ Docs avancées  
 - v2.2.0 ☐ CI/CD  
-- # ## # v3.0.0 ☐ Interface + Export 3D
+- v3.0.0 ☐ Interface + Export 3D
 
 ### 💬 Partage
 >>Tests, idées, optimisations, contributions.
